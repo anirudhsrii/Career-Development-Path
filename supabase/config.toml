@@ -1,0 +1,7 @@
+project_id = "lewrpxzmcztkelzjxkxq"
+
+[functions.skill-gap]
+verify_jwt = false
+
+[functions.roadmap]
+verify_jwt = false
